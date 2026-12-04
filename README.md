@@ -8,7 +8,7 @@ Practice repository for Senior Project I — Assignment 1 (One-Hour GitHub Devel
 
 **Technology Interest:** UX/UI Design
 
-**Senior Project Skill Goal:** Mobile App Development
+**Senior Project Skill Goal:** Product Design Improvement
 
 ## Running the program
 
@@ -26,7 +26,7 @@ Senior Project Developer Profile
 Name: Miles James
 Major: Computer Science
 Technology Interest: UX/UI Design
-Skill Goal: Mobile App Development
+Skill Goal: Product Design Improvement
 ```
 
 ## Project structure
